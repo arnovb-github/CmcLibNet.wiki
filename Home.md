@@ -1,1 +1,1 @@
-Documentation [here](http://cmclibnet.vovin.nl/documentation/)
+Technical documentation [here](http://cmclibnet.vovin.nl/documentation/)

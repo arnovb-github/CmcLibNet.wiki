@@ -1,3 +1,3 @@
 [Main page](http://cmclibnet.vovin.nl)
 
-Technical documentation [here](http://cmclibnet.vovin.nl/documentation/)
+[API Reference](http://cmclibnet.vovin.nl/documentation/) (includes examples)

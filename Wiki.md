@@ -1,3 +1,3 @@
-[Main page](http://cmclibnet.vovin.nl)
+[Main page](http://vovin.nl/cmclibnet)
 
-[API Reference](http://cmclibnet.vovin.nl/documentation/) (includes examples)
+[API Reference](http://vovin.nl/cmclibnet/documentation/) (includes examples)
